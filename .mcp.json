@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linkedin-jobs-scraper": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=harshmaur/linkedin-jobs-scraper"
+    }
+  }
+}

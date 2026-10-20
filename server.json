@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.harshmaur/linkedin-jobs-scraper",
+  "title": "LinkedIn Jobs Scraper (Apify) – salary, recruiter and company data",
+  "description": "LinkedIn job listings as JSON: salary, recruiter, applicants, company data. No login. From $0.40/1k",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/harshmaur/linkedin-jobs-scraper",
+  "repository": {
+    "url": "https://github.com/harshmaur/apify-linkedin-jobs-scraper",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=harshmaur/linkedin-jobs-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token as 'Bearer <APIFY_TOKEN>'. Free token at https://console.apify.com/account/integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

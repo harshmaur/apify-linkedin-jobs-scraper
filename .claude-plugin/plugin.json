@@ -1,0 +1,10 @@
+{
+  "name": "apify-linkedin-jobs-scraper",
+  "version": "1.0.0",
+  "description": "Find LinkedIn jobs by title and location and export them with salary, recruiter, applicant count and company data, through the LinkedIn Jobs Scraper Apify Actor. No LinkedIn login.",
+  "author": { "name": "Harsh Maur", "url": "https://github.com/harshmaur" },
+  "homepage": "https://apify.com/harshmaur/linkedin-jobs-scraper",
+  "repository": "https://github.com/harshmaur/apify-linkedin-jobs-scraper",
+  "license": "MIT",
+  "keywords": ["linkedin", "linkedin-jobs", "job-search", "recruiting", "salary-data", "apify", "mcp"]
+}

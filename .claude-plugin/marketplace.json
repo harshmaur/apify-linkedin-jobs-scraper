@@ -1,0 +1,16 @@
+{
+  "name": "apify-linkedin-jobs-scraper",
+  "description": "LinkedIn Jobs Scraper skill and hosted Apify MCP tool for Claude Code: job listings with salary, recruiter and company fields.",
+  "owner": {
+    "name": "Harsh Maur",
+    "url": "https://github.com/harshmaur"
+  },
+  "plugins": [
+    {
+      "name": "apify-linkedin-jobs-scraper",
+      "source": "./",
+      "description": "Search LinkedIn jobs and get one JSON row per job: description, seniority, salary range, recruiter and optional company size. No LinkedIn account needed.",
+      "category": "data"
+    }
+  ]
+}
