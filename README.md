@@ -1,5 +1,7 @@
 # LinkedIn Jobs Scraper — MCP server and agent skill
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-harshmaur-apify-linkedin-jobs-scraper-53819398/badge.svg)](https://www.tensorblock.co/mcp/servers/github-harshmaur-apify-linkedin-jobs-scraper-53819398)
+
 Give your AI agent live LinkedIn job data. This repo connects Claude, Cursor, Codex and any other MCP client or skill-aware agent to the [LinkedIn Jobs Scraper](https://apify.com/harshmaur/linkedin-jobs-scraper) Apify Actor.
 
 Ask for "data engineer jobs in Berlin from this week" and get one row per job: title, company, location, posting date, full description in Markdown, seniority, employment type, applicant count, salary with parsed minimum and maximum, the recruiter who posted it, and optional company size, website and headquarters.
